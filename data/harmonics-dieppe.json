@@ -2,8 +2,8 @@
   "_comment": [
     "Constantes harmoniques ajustées automatiquement par scripts/fit_harmonics.py.",
     "Ne pas éditer à la main : le prochain passage écrasera les valeurs.",
-    "Ajusté sur 464 points couvrant 119.8 jours.",
-    "Écart RMS 5.1 cm, écart maximal 15.7 cm.",
+    "Ajusté sur 468 points couvrant 120.8 jours.",
+    "Écart RMS 5.2 cm, écart maximal 16.1 cm.",
     "g : phase en degrés, référence Greenwich, convention de scripts/tidal.py",
     "et js/data/harmonics.js — les deux DOIVENT rester identiques.",
     "Les constituants portant 'held' n'étaient pas séparables sur cette durée :",
@@ -17,119 +17,119 @@
   "lat": 49.9319,
   "lon": 1.0847,
   "datum": "ZH (zéro hydrographique SHOM)",
-  "z0": 4.9256,
-  "meanSpringRange": 9.037,
+  "z0": 4.9238,
+  "meanSpringRange": 9.053,
   "provisional": false,
-  "fittedAt": "2026-12-01T19:27:20+00:00",
-  "rmsM": 0.0515,
-  "maxErrorM": 0.1573,
-  "spanDays": 119.8,
-  "nPoints": 464,
+  "fittedAt": "2026-12-02T12:28:30+00:00",
+  "rmsM": 0.0524,
+  "maxErrorM": 0.1612,
+  "spanDays": 120.8,
+  "nPoints": 468,
   "resolvedCount": 10,
   "constituents": {
     "M2": {
-      "A": 3.3167,
-      "g": 298.63
+      "A": 3.3195,
+      "g": 298.59
     },
     "S2": {
-      "A": 1.2016,
-      "g": 339.18
+      "A": 1.2068,
+      "g": 339.17
     },
     "N2": {
-      "A": 0.5975,
-      "g": 263.46
+      "A": 0.5989,
+      "g": 263.19
     },
     "M4": {
-      "A": 0.2301,
-      "g": 194.07,
+      "A": 0.2308,
+      "g": 194.47,
       "held": true
     },
     "MS4": {
-      "A": 0.1515,
-      "g": 250.55,
+      "A": 0.1514,
+      "g": 250.85,
       "held": true
     },
     "M6": {
-      "A": 0.1821,
-      "g": 109.7,
+      "A": 0.1829,
+      "g": 109.64,
       "held": true
     },
     "K1": {
-      "A": 0.086,
-      "g": 108.47
+      "A": 0.0861,
+      "g": 108.62
     },
     "O1": {
-      "A": 0.0435,
-      "g": 12.97
+      "A": 0.0434,
+      "g": 12.64
     },
     "MSF": {
-      "A": 0.1514,
-      "g": 241.33
+      "A": 0.1519,
+      "g": 241.99
     },
     "MM": {
-      "A": 0.0298,
-      "g": 203.3
+      "A": 0.0327,
+      "g": 201.6
     },
     "L2": {
-      "A": 0.074,
-      "g": 287.16
+      "A": 0.0763,
+      "g": 288.81
     },
     "K2": {
-      "A": 0.3375,
-      "g": 341.4,
+      "A": 0.3348,
+      "g": 340.89,
       "held": true
     },
     "NU2": {
-      "A": 0.1434,
-      "g": 288.37,
+      "A": 0.1421,
+      "g": 287.74,
       "held": true
     },
     "2N2": {
-      "A": 0.1273,
-      "g": 225.95
+      "A": 0.1226,
+      "g": 226.21
     },
     "MU2": {
-      "A": 0.0435,
-      "g": 149.78,
+      "A": 0.0421,
+      "g": 147.43,
       "held": true
     },
     "MN4": {
-      "A": 0.0352,
-      "g": 156.57,
+      "A": 0.0362,
+      "g": 159.19,
       "held": true
     },
     "2MS6": {
-      "A": 0.0549,
-      "g": 173.94,
+      "A": 0.0551,
+      "g": 173.14,
       "held": true
     },
     "P1": {
       "A": 0.0312,
-      "g": 87.2,
+      "g": 87.12,
       "held": true
     },
     "Q1": {
-      "A": 0.0103,
-      "g": 343.81
+      "A": 0.0102,
+      "g": 344.71
     },
     "T2": {
-      "A": 0.0743,
-      "g": 332.13,
+      "A": 0.0749,
+      "g": 329.85,
       "held": true
     },
     "S1": {
-      "A": 0.0098,
-      "g": 207.47,
+      "A": 0.0097,
+      "g": 206.19,
       "held": true
     },
     "LDA2": {
-      "A": 0.0699,
-      "g": 302.0,
+      "A": 0.0709,
+      "g": 301.81,
       "held": true
     },
     "MF": {
-      "A": 0.0188,
-      "g": 308.11,
+      "A": 0.018,
+      "g": 303.87,
       "held": true
     }
   }
